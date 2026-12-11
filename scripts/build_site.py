@@ -62,7 +62,7 @@ FOOTER = f"""<footer class="site-footer on-dark">
     <div class="footer-top">
       <div>
         <a class="brand" href="/" aria-label="Mully Fulfillment home">{LOGO}</a>
-        <p class="footer-tagline display">You build the brand. We run the <em>operation.</em></p>
+        <p class="footer-tagline">You build the brand. We run the <em>operation.</em></p>
       </div>
       <div>
         <h3>Services</h3>
@@ -97,9 +97,7 @@ FOOTER = f"""<footer class="site-footer on-dark">
 FONTS = (
     '<link rel="preconnect" href="https://fonts.googleapis.com">'
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-    '<link rel="preconnect" href="https://api.fontshare.com" crossorigin>'
-    '<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">'
-    '<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">'
+    '<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">'
 )
 
 ORG_LD = {
@@ -140,8 +138,8 @@ def layout(meta: dict, body: str, extra_head: str = "") -> str:
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
 {FONTS}
-<link rel="stylesheet" href="/assets/css/site.css?v=3">
-<style>.brand svg .logo-accent{{fill:var(--mint-ink)}}.on-dark .brand svg .logo-accent{{fill:var(--mint)}}</style>
+<link rel="stylesheet" href="/assets/css/site.css?v=4">
+<style>.brand svg .logo-accent{{fill:var(--blue)}}.on-dark .brand svg .logo-accent{{fill:var(--blue-soft)}}</style>
 {extra_head}
 <script type="application/ld+json">{ld}</script>
 </head>
@@ -257,7 +255,7 @@ def build_blog():
         f'<h2>{html.escape(p["title"])}</h2><p>{html.escape(p["description"][:170])}</p></a>'
         for p in posts
     )
-    body = f"""<section class="page-hero"><div class="hero__lines" aria-hidden="true"></div><div class="wrap">
+    body = f"""<section class="page-hero"><div class="wrap">
   <div><span class="eyebrow">Insights</span><h1>Notes from the <em>warehouse floor.</em></h1>
   <p class="lede">Practical writing on fulfillment, inventory and running a DTC operation, from a team that runs one.</p></div>
 </div></section>

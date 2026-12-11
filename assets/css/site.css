@@ -524,3 +524,16 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .bleed--plain p { margin-top: 0; }
 .bleed--plain { background: var(--forest-2); border-top: 1px solid var(--rule-dark); }
 @media (max-width: 860px) { .bleed--plain .wrap { grid-template-columns: 1fr; gap: 1.25rem; } }
+/* Hero mosaic: licensed stock product and lifestyle photography */
+.hero__mosaic { position: relative; display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr 1fr; gap: .75rem; aspect-ratio: 5 / 5.2; }
+.hero__mosaic figure { margin: 0; overflow: hidden; border-radius: var(--radius); background: #e6e1d6; }
+.hero__mosaic img { width: 100%; height: 100%; object-fit: cover; }
+.hero__mosaic .m-a { grid-row: 1 / 3; }
+.hero__mosaic .hero__badge { left: .75rem; right: auto; max-width: 21rem; bottom: .75rem; }
+@media (max-width: 860px) { .hero__mosaic { aspect-ratio: 4 / 3.6; } }
+@media (max-width: 480px) { .hero__mosaic .hero__badge { right: .75rem; max-width: none; } }
+.hero__mosaic .hero__badge { max-width: calc(55.5% - 1.875rem); flex-direction: column; align-items: flex-start; gap: .35rem; }
+@media (max-width: 860px) {
+  .hero__mosaic { aspect-ratio: auto; grid-template-rows: 10rem 10rem auto; }
+  .hero__mosaic .hero__badge { position: static; grid-column: 1 / -1; max-width: none; flex-direction: row; align-items: center; gap: .75rem; background: var(--paper); border: 1px solid var(--rule); }
+}

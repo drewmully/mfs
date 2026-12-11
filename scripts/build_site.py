@@ -138,7 +138,7 @@ def layout(meta: dict, body: str, extra_head: str = "") -> str:
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
 {FONTS}
-<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<link rel="stylesheet" href="/assets/css/site.css?v=9">
 <style>.brand svg .logo-accent{{fill:var(--blue)}}.on-dark .brand svg .logo-accent{{fill:var(--blue-soft)}}</style>
 {extra_head}
 <script type="application/ld+json">{ld}</script>

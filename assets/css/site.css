@@ -805,4 +805,3 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .logos .logo--mully { height: 30px; filter: brightness(0); }
 .person__img img { filter: none; }
 .person__img { background: #f4f4f1; }
-.person__img img, .bio__img img, img[src*="-sketch"] { mix-blend-mode: multiply; filter: none; }

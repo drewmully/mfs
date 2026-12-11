@@ -759,3 +759,34 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
   .hero__actions .btn { padding-top: .65rem; padding-bottom: .65rem; }
 }
 .pillar__head h3 { font-size: clamp(1.15rem, .7rem + .95vw, 1.6rem); white-space: nowrap; }
+
+/* Product lineup (home hero) */
+.lineup { position: absolute; z-index: 2; right: clamp(0rem, 2vw, 2rem); bottom: 51px; height: calc(100% - 51px - clamp(2rem, 9svh, 6rem)); width: 44%; display: flex; align-items: flex-end; justify-content: flex-end; pointer-events: none; }
+.lineup .cut { position: relative; height: 100%; display: flex; align-items: flex-end; margin: 0; }
+.lineup .cut img { height: 100%; width: auto; max-width: none; }
+.lineup__box { height: 30% !important; margin-right: -4% !important; z-index: 1; }
+.lineup__bottle { height: 66% !important; z-index: 2; }
+.lineup__can { height: 82% !important; margin-left: -2% !important; z-index: 3; }
+.lineup__candle { height: 34% !important; margin-left: -1% !important; z-index: 4; }
+.lineup__tube { height: 50% !important; margin-left: -3% !important; z-index: 3; transform: translateY(-6%); }
+@media (max-width: 860px) {
+  .lineup { position: relative; right: auto; bottom: auto; width: 100%; height: auto; flex: 1 1 0; min-height: 0; margin-top: .75rem; justify-content: center; }
+}
+.bleed__cut--shirt { width: clamp(15rem, 28vw, 25rem); bottom: 2.5rem; }
+.bleed__cut--candle { width: clamp(11rem, 18vw, 16rem); bottom: 0; }
+.who__cut--pair { width: auto !important; display: flex; align-items: flex-end; justify-content: flex-end; gap: .5rem; }
+.who__cut--pair img { width: auto !important; height: clamp(9rem, 14vw, 13rem); max-height: none; }
+.who__cut--pair img + img { height: clamp(7rem, 10.5vw, 10rem); transform: rotate(-12deg) translateY(-4%); }
+.cut--can { width: clamp(6.5rem, 10vw, 9.5rem); right: clamp(3rem, 12vw, 12rem); }
+.cut--shirt { width: clamp(16rem, 30vw, 27rem); bottom: 2.5rem; }
+@media (max-width: 860px) {
+  .bleed__cut--shirt { width: min(15rem, 62vw); bottom: auto; margin-bottom: 2rem; }
+  .bleed__cut--candle { width: min(11rem, 46vw); }
+  .cut--can { width: auto; right: auto; }
+  .cut--shirt { width: auto; bottom: auto; }
+}
+@media (min-width: 861px) {
+  .lineup { width: 38%; height: min(calc(100% - 51px - clamp(2rem, 9svh, 6rem)), 40cqi); }
+}
+.lineup__tube { margin-left: -6% !important; }
+@media (max-width: 860px) { .lineup { justify-content: flex-end; } }

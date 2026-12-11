@@ -497,3 +497,30 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .brand svg { height: 30px; }
 .price-card .btn { background: var(--cream); color: var(--forest-2); border-color: var(--cream); }
 .price-card .btn:hover { background: var(--mint); border-color: var(--mint); }
+
+/* Type-led panels (replace photography until real MFS photos are available) */
+.hero__panel, .panel { border: 1px solid var(--rule); border-radius: var(--radius); background: var(--paper); align-self: center; }
+.hero__panel { background: var(--forest-2); color: var(--cream); border-color: var(--forest-2); }
+.panel--dark { background: transparent; border-color: var(--rule-dark); }
+.panel__head { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; border-bottom: 1px solid var(--rule); font-size: var(--text-xs); font-weight: 600; letter-spacing: .02em; }
+.panel__head span + span { color: var(--muted); font-weight: 500; }
+.hero__panel .panel__head, .panel--dark .panel__head { border-color: var(--rule-dark); }
+.hero__panel .panel__head span + span, .panel--dark .panel__head span + span { color: rgba(243,240,233,.6); }
+.panel__rows { list-style: none; margin: 0; padding: 0; }
+.panel__rows li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; align-items: baseline; padding: 1rem 1.25rem; border-bottom: 1px solid var(--rule); font-size: var(--text-base); }
+.panel__rows li:last-child { border-bottom: 0; }
+.hero__panel .panel__rows li, .panel--dark .panel__rows li { border-color: var(--rule-dark); }
+.panel__tag { font-size: var(--text-xs); color: var(--mint-ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.hero__panel .panel__tag, .panel--dark .panel__tag { color: var(--mint); }
+.panel__foot { display: flex; gap: 1rem; align-items: center; padding: 1.1rem 1.25rem; border-top: 1px solid var(--rule-dark); font-size: var(--text-xs); line-height: 1.45; color: rgba(243,240,233,.78); }
+.panel__foot strong { font-family: var(--font-display); font-weight: 400; font-size: 2rem; line-height: 1; color: var(--mint); white-space: nowrap; }
+@media (max-width: 480px) { .panel__rows li { grid-template-columns: 5.25rem 1fr; } }
+.bleed--plain { background: var(--forest); min-height: 0; padding-top: var(--section); }
+.bleed--plain::after { display: none; }
+.bleed--plain .wrap { padding-bottom: var(--section); }
+.logos img { height: 26px; }
+.logos img[src*="woocommerce"] { height: 20px; }
+.bleed--plain .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: end; }
+.bleed--plain p { margin-top: 0; }
+.bleed--plain { background: var(--forest-2); border-top: 1px solid var(--rule-dark); }
+@media (max-width: 860px) { .bleed--plain .wrap { grid-template-columns: 1fr; gap: 1.25rem; } }

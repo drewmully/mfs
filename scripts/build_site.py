@@ -119,7 +119,7 @@ def layout(meta: dict, body: str, extra_head: str = "") -> str:
     title = meta["title"]
     desc = meta["description"]
     canonical = SITE + path
-    og_img = SITE + meta.get("image", "/assets/img/hero_packer.webp")
+    og_img = SITE + meta.get("image", "/assets/img/og.png")
     ld = json.dumps(meta.get("ld", ORG_LD))
     return f"""<!DOCTYPE html>
 <html lang="en">

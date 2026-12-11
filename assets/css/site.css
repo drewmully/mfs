@@ -790,3 +790,17 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 }
 .lineup__tube { margin-left: -6% !important; }
 @media (max-width: 860px) { .lineup { justify-content: flex-end; } }
+/* client logos: one ink color, equal optical area */
+.case__logo { height: 52px; display: flex; align-items: center; }
+.case__logo img { width: auto; max-height: none; filter: none; opacity: .88; }
+.case__logo .logo--nt { height: 23px; }
+.case__logo .logo--ll { height: 44px; }
+.case__logo .logo--mc { height: 44px; }
+.on-dark .case__logo img { filter: invert(1); }
+.logos { gap: clamp(2rem, 5vw, 4.5rem); }
+.logos img { filter: none; opacity: .88; }
+.logos .logo--nt { height: 23px; }
+.logos .logo--ll { height: 44px; }
+.logos .logo--mc { height: 44px; }
+.logos .logo--mully { height: 30px; filter: brightness(0); }
+.person__img img { filter: none; }

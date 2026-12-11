@@ -290,6 +290,7 @@ def build():
         if not meta.get("noindex"):
             pages.append(meta["path"])
     posts = build_blog()
+    write_blog_template()
     today = date.today().isoformat()
     urls = [f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod></url>" for p in pages]
     urls.append(f"  <url><loc>{SITE}/blog/</loc><lastmod>{today}</lastmod></url>")

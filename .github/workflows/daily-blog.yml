@@ -48,13 +48,14 @@ jobs:
         run: |
           set -e
           python scripts/generate-blog.py
+          python scripts/build_site.py
 
       - name: Commit and push new post
         run: |
           set -e
           git config user.name "MFS Blog Bot"
           git config user.email "blog-bot@mullyfulfillment.com"
-          git add blog/ sitemap.xml
+          git add blog/ sitemap.xml src/blog-cache.json
 
           # Only commit if there are changes
           if git diff --cached --quiet; then

@@ -1,0 +1,17 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/team/dakarai.html", "destination": "/about/#team", "permanent": true },
+    { "source": "/team", "destination": "/about/#team", "permanent": true },
+    { "source": "/apply", "destination": "/contact/", "permanent": true },
+    { "source": "/fulfillment", "destination": "/fulfillment/", "permanent": true },
+    { "source": "/managed-commerce", "destination": "/managed-commerce/", "permanent": true },
+    { "source": "/results", "destination": "/results/", "permanent": true },
+    { "source": "/about", "destination": "/about/", "permanent": true },
+    { "source": "/contact", "destination": "/contact/", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
+  ]
+}

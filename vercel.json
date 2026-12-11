@@ -1,6 +1,5 @@
 {
   "cleanUrls": false,
-  "trailingSlash": false,
   "redirects": [
     { "source": "/team/dakarai.html", "destination": "/about/#team", "permanent": true },
     { "source": "/team", "destination": "/about/#team", "permanent": true },
